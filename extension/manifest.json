@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Hamage Video Downloader",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "description": "User-initiated MP4/WebM discovery and unencrypted HLS VOD downloads via local FFmpeg.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "webRequest",
+    "downloads",
+    "storage",
+    "alarms",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Hamage Video Downloader"
+  },
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAolDe5NuGmTLU7rrgBnSb8BDWhgNt2xLRS+GDyV8m6RJfQhXoVHv7VQCz5EqXIR1+CvTleslpYg7kNs5uGHmtMHngYo/lnQ/q6MChcrLTv2ARqli/im9jigrwq6fdq1LVEx9LqidvIgstvTDW8zD7Em8U9FoC3h7xUYIx/IOEVIxGraSM+TR4+hDTDnBy81Ns7Icw3x2d+UKjZ8lkB/yJLZER/AVqkSUqJGcqZtuMqATJY3z6sUPlKMzU/z50ugX1yLhh8KelTd2ZeqO0tkRIl7r+kSptHLA5tGDRoUmgaPs71CZFVaV3ofmKvyT02yIRPeegbu597rfF4xnKUyI/2QIDAQAB",
+  "version_name": "1.0 Stable"
+}

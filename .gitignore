@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+native/_internal/
+_internal/
+*.exe
+*.dll
+*.pyd
+*.zip
+artifacts/

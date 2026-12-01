@@ -1,0 +1,2424 @@
+{
+  "scope": "Build tools; not copied into application. Initial packages anchored by official base archive SHA; additional packages by individual signed archive SHA.",
+  "packages": [
+    {
+      "name": "base",
+      "version": "2022.06-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://www.msys2.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "bash",
+      "version": "5.3.20-3",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/bash/bash.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "bash-completion",
+      "version": "2.18.0-1",
+      "licenses": [
+        "spdx:GPL-2.0-only"
+      ],
+      "upstream": [
+        "https://github.com/scop/bash-completion"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "brotli",
+      "version": "1.2.1-1",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://github.com/google/brotli"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "bsdtar",
+      "version": "3.8.11-3",
+      "licenses": [
+        "spdx:BSD-2-Clause"
+      ],
+      "upstream": [
+        "https://libarchive.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "bzip2",
+      "version": "1.0.8-4",
+      "licenses": [
+        "custom"
+      ],
+      "upstream": [
+        "http://www.bzip.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20261123-1",
+      "licenses": [
+        "spdx:MPL-2.0 AND GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/"
+      ],
+      "archive": {
+        "file": "ca-certificates-20261123-1-any.pkg.tar.zst",
+        "sha256": "c1efd6a5e4f2d02467c70485d5fc69a4285527d8250ba5ad70966bdf24dcddfa",
+        "bytes": 390087,
+        "package": "ca-certificates",
+        "version": "20261123-1",
+        "license": [
+          "spdx:MPL-2.0 AND GPL-2.0-or-later"
+        ],
+        "upstream": [
+          "https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/"
+        ],
+        "base": [
+          "ca-certificates"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/ca-certificates-20261123-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "13b05f13b4dbf461477a5883bb3c51ebd683e6f663a0b3e9833272e63a1f33fb",
+        "pkgbuildSHA256": "c4ba67c39110def694bf70751b1051e4f62027fd09519579c47f8690339fa9c5"
+      }
+    },
+    {
+      "name": "coreutils",
+      "version": "9.0-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/coreutils"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "curl",
+      "version": "8.23.0-2",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://curl.se/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "dash",
+      "version": "0.5.13.6-1",
+      "licenses": [
+        "spdx:BSD-3-Clause AND GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "http://gondor.apana.org.au/~herbert/dash/"
+      ],
+      "archive": {
+        "file": "dash-0.5.13.6-1-x86_64.pkg.tar.zst",
+        "sha256": "19bb0d0a57ddb237b29602f879a02da8aa05236dc4efc83b357e77e5a26d66b4",
+        "bytes": 83119,
+        "package": "dash",
+        "version": "0.5.13.6-1",
+        "license": [
+          "spdx:BSD-3-Clause AND GPL-2.0-or-later"
+        ],
+        "upstream": [
+          "http://gondor.apana.org.au/~herbert/dash/"
+        ],
+        "base": [
+          "dash"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/dash-0.5.13.6-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "83d595162965e857c71a343e5e6fe50525255637a95f6867cb8d8d70764715d7",
+        "pkgbuildSHA256": "c734d364a3358c102ebc48555f8f8ef0a83745cccada9e4d0cca17436039fa35"
+      }
+    },
+    {
+      "name": "diffutils",
+      "version": "3.12-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/diffutils"
+      ],
+      "archive": {
+        "file": "diffutils-3.12-1-x86_64.pkg.tar.zst",
+        "sha256": "7902c8ce3d4dd69a0f5e98dc9d5c83c17b23314ba486169db57ef6e2835ce3b6",
+        "bytes": 394515,
+        "package": "diffutils",
+        "version": "3.12-1",
+        "license": [
+          "spdx:GPL-3.0-or-later"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/diffutils"
+        ],
+        "base": [
+          "diffutils"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/diffutils-3.12-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "f25457caac4b77e5341e8fd02a53e696a023024ed398992eec199a43fd26c811",
+        "pkgbuildSHA256": "1e23b99903475f289ec3cf75c4e5d11a415d871f54601c25d1d8196c8b6e6375"
+      }
+    },
+    {
+      "name": "file",
+      "version": "5.48-2",
+      "licenses": [
+        "spdx:BSD-2-Clause"
+      ],
+      "upstream": [
+        "https://www.darwinsys.com/file/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "filesystem",
+      "version": "2026.10.18-3",
+      "licenses": [
+        "spdx:BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://github.com/msys2/MSYS2-packages/tree/master/filesystem"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "findutils",
+      "version": "4.11.0-2",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/findutils"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "gawk",
+      "version": "5.4.2-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gawk/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "gcc-libs",
+      "version": "16.2.0-1",
+      "licenses": [
+        "spdx:LGPL-2.1-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "upstream": [
+        "https://gcc.gnu.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "getent",
+      "version": "2.18.90-6",
+      "licenses": [
+        "LGPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/libc/libc.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "gettext",
+      "version": "0.22.5-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gettext/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "gmp",
+      "version": "6.3.0-2",
+      "licenses": [
+        "LGPL3"
+      ],
+      "upstream": [
+        "https://gmplib.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "gnupg",
+      "version": "2.4.9-3",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://gnupg.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "grep",
+      "version": "1~3.12-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/grep/"
+      ],
+      "archive": {
+        "file": "grep-1~3.12-1-x86_64.pkg.tar.zst",
+        "sha256": "f7e7967b01b283a394834b10e8bb52b04b0839bc38ae7b4e908a1617cbe25bc7",
+        "bytes": 278554,
+        "package": "grep",
+        "version": "1~3.12-1",
+        "license": [
+          "spdx:GPL-3.0-or-later"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/grep/"
+        ],
+        "base": [
+          "grep"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/grep-1~3.12-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "d679e9affc36d4706ca2b540c260094bf7bc0e5aa269b752a062d13651cf1765",
+        "pkgbuildSHA256": "beb80a53cf219c3445b69f99808005f75e3aea556a92900dd9daa1f7f070c02c"
+      }
+    },
+    {
+      "name": "gzip",
+      "version": "1.15-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gzip/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "inetutils",
+      "version": "2.8-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/inetutils/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "info",
+      "version": "7.2-4",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/texinfo/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "less",
+      "version": "710-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "http://www.greenwoodsoftware.com/less"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libargp",
+      "version": "20260115-1",
+      "licenses": [
+        "spdx:LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gnulib/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libasprintf",
+      "version": "0.22.5-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gettext/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libassuan",
+      "version": "3.0.2-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://gnupg.org/related_software/libassuan"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libbz2",
+      "version": "1.0.8-4",
+      "licenses": [
+        "custom"
+      ],
+      "upstream": [
+        "http://www.bzip.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libcurl",
+      "version": "8.23.0-2",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://curl.se/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.2-1",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://sourceware.org/libffi/"
+      ],
+      "archive": {
+        "file": "libffi-3.8.2-1-x86_64.pkg.tar.zst",
+        "sha256": "c6a5380a8694aa11cc2d0c95bf45b14b79002ca55b22ee0b46b684e4e0d0c68f",
+        "bytes": 35571,
+        "package": "libffi",
+        "version": "3.8.2-1",
+        "license": [
+          "spdx:MIT"
+        ],
+        "upstream": [
+          "https://sourceware.org/libffi/"
+        ],
+        "base": [
+          "libffi"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/libffi-3.8.2-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "1003e1680476f5fcf6e1ad71699d6a3d33bf8abc0e31b4531f3a43274323288b",
+        "pkgbuildSHA256": "394f24fd8c34c4932e55077dff553272322dc1c34b9d8aec44ea95997e2a4df0"
+      }
+    },
+    {
+      "name": "libgcrypt",
+      "version": "1.12.4-1",
+      "licenses": [
+        "spdx:LGPL-2.1-or-later AND GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://gnupg.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libgettextpo",
+      "version": "0.22.5-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gettext/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libgnutls",
+      "version": "3.8.14-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later",
+        "spdx:LGPL-2.1-or-later"
+      ],
+      "upstream": [
+        "https://www.gnutls.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libgpg-error",
+      "version": "1.61-1",
+      "licenses": [
+        "spdx:LGPL-2.1-or-later"
+      ],
+      "upstream": [
+        "https://gnupg.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libhogweed",
+      "version": "4.0-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later OR LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.lysator.liu.se/~nisse/nettle/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libiconv",
+      "version": "1.19.1-1",
+      "licenses": [
+        "spdx:GPL-3.0-only AND LGPL-2.1-only"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/libiconv/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libidn2",
+      "version": "2.3.8-1",
+      "licenses": [
+        "GPL3",
+        "LGPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/libidn/#libidn2"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libintl",
+      "version": "0.22.5-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gettext/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libksba",
+      "version": "1.9.1-1",
+      "licenses": [
+        "spdx:LGPL-3.0-or-later OR GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnupg.org/related_software/libksba/"
+      ],
+      "archive": {
+        "file": "libksba-1.9.1-1-x86_64.pkg.tar.zst",
+        "sha256": "aafa03e4f7cc9c6fc988c004a41c6499302566cf35eb9e700e102eb7a0ee2448",
+        "bytes": 151182,
+        "package": "libksba",
+        "version": "1.9.1-1",
+        "license": [
+          "spdx:LGPL-3.0-or-later OR GPL-2.0-or-later"
+        ],
+        "upstream": [
+          "https://www.gnupg.org/related_software/libksba/"
+        ],
+        "base": [
+          "libksba"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/libksba-1.9.1-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "7841d5097e9a82cf7c40c0ac878f1a7f0ed2a5d64a87892b1dc27655d8d8b1a6",
+        "pkgbuildSHA256": "66be06430c2e08f41f1dae4dc10d0ba280945c45ad136877b4761c7db8b331a6"
+      }
+    },
+    {
+      "name": "liblz4",
+      "version": "1.11.1-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://lz4.github.io/lz4/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "liblzma",
+      "version": "5.8.4-1",
+      "licenses": [
+        "spdx:LGPL-2.1-or-later"
+      ],
+      "upstream": [
+        "https://tukaani.org/xz/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libnettle",
+      "version": "4.0-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later OR LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.lysator.liu.se/~nisse/nettle/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libnghttp2",
+      "version": "1.71.0-2",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://nghttp2.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libnghttp3",
+      "version": "1.19.0-1",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://nghttp2.org/nghttp3"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libngtcp2",
+      "version": "1.26.0-2",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://nghttp2.org/ngtcp2"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libnpth",
+      "version": "1.8-1",
+      "licenses": [
+        "LGPL"
+      ],
+      "upstream": [
+        "https://gnupg.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libopenssl",
+      "version": "4.1.0-1",
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "upstream": [
+        "https://openssl-library.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libp11-kit",
+      "version": "0.26.6-1",
+      "licenses": [
+        "spdx:BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://p11-glue.freedesktop.org/p11-kit.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libpcre",
+      "version": "8.45-5",
+      "licenses": [
+        "BSD"
+      ],
+      "upstream": [
+        "https://www.pcre.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libpcre2_8",
+      "version": "10.49-1",
+      "licenses": [
+        "spdx:BSD-3-Clause WITH PCRE2-exception"
+      ],
+      "upstream": [
+        "https://www.pcre.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libpsl",
+      "version": "0.23.2-2",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://github.com/rockdaboot/libpsl"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libreadline",
+      "version": "8.3.006-2",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://tiswww.case.edu/php/chet/readline/rltop.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libsqlite",
+      "version": "3.54.1-1",
+      "licenses": [
+        "spdx:LicenseRef-Sqlite"
+      ],
+      "upstream": [
+        "https://www.sqlite.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libssh2",
+      "version": "1.11.1-2",
+      "licenses": [
+        "spdx:BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://libssh2.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libtasn1",
+      "version": "4.21.0-1",
+      "licenses": [
+        "GPL3",
+        "LGPL"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/libtasn1/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libunistring",
+      "version": "1.5-1",
+      "licenses": [
+        "spdx:LGPL-3.0-or-later OR GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/libunistring/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libutil-linux",
+      "version": "2.42.4-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.kernel.org/pub/linux/utils/util-linux/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libxcrypt",
+      "version": "4.5.2-1",
+      "licenses": [
+        "spdx:LGPL-2.1-or-later"
+      ],
+      "upstream": [
+        "https://github.com/besser82/libxcrypt/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "libzstd",
+      "version": "1.6.0-1",
+      "licenses": [
+        "spdx:BSD-3-Clause OR GPL-2.0-only"
+      ],
+      "upstream": [
+        "https://facebook.github.io/zstd/"
+      ],
+      "archive": {
+        "file": "libzstd-1.6.0-1-x86_64.pkg.tar.zst",
+        "sha256": "a07c65034dccb9a3d6ce86910b540ce90e68c1f4d66a07258ea72b9409b520c6",
+        "bytes": 313443,
+        "package": "libzstd",
+        "version": "1.6.0-1",
+        "license": [
+          "spdx:BSD-3-Clause OR GPL-2.0-only"
+        ],
+        "upstream": [
+          "https://facebook.github.io/zstd/"
+        ],
+        "base": [
+          "zstd"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/libzstd-1.6.0-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "f203246d86dd63a1f30f99518d99c70ae9ff6c4b4f6c360b83c4025d47cec7d0",
+        "pkgbuildSHA256": "976abcf56659c40bacff96066a8aadc783a48f116b58b40a60bcc4c40b09d075"
+      }
+    },
+    {
+      "name": "make",
+      "version": "4.4.1-3",
+      "licenses": [
+        "GPL3"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/make"
+      ],
+      "archive": {
+        "file": "make-4.4.1-3-x86_64.pkg.tar.zst",
+        "sha256": "af0bdba17f06fe037f0194069adaa31a8fe45f1a11381501896aea1fae37bd5d",
+        "bytes": 514683,
+        "package": "make",
+        "version": "4.4.1-3",
+        "license": [
+          "GPL3"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/make"
+        ],
+        "base": [
+          "make"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/make-4.4.1-3-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "7f53c96aeb1a29d9917e2b00e9f709fbdc5b0458e6535e88b1fed69365191265",
+        "pkgbuildSHA256": "69f87ad52645f139fece88d002729ae58741910346fb60cf6049b2e36a5bfb04"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-binutils",
+      "version": "2.47-5",
+      "licenses": [
+        "spdx:GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-3.0-or-later AND LGPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/binutils/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-binutils-2.47-5-any.pkg.tar.zst",
+        "sha256": "5a7d1127df76c2a06e37659cee57b18a3e4a59b2714e71469aa90049831a667d",
+        "bytes": 6625711,
+        "package": "mingw-w64-ucrt-x86_64-binutils",
+        "version": "2.47-5",
+        "license": [
+          "spdx:GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-3.0-or-later AND LGPL-2.0-or-later"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/binutils/"
+        ],
+        "base": [
+          "mingw-w64-binutils"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-binutils-2.47-5-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "02c27aa4d0eb7a737c6cb25e8b5ac3c6fe10913cec206889f859dcfa93c3939f",
+        "pkgbuildSHA256": "f6ab6261ca5aaeabf29fc15c2b445dd1194d49967fe60172134316a8371c99d6"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-bzip2",
+      "version": "1.0.8-4",
+      "licenses": [
+        "custom"
+      ],
+      "upstream": [
+        "https://sourceware.org/bzip2/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-bzip2-1.0.8-4-any.pkg.tar.zst",
+        "sha256": "f03a2174034ddd2d96cecd34f617c5f8e2ef86c812b8d2bb3b8875257f2c8bfa",
+        "bytes": 94396,
+        "package": "mingw-w64-ucrt-x86_64-bzip2",
+        "version": "1.0.8-4",
+        "license": [
+          "custom"
+        ],
+        "upstream": [
+          "https://sourceware.org/bzip2/"
+        ],
+        "base": [
+          "mingw-w64-bzip2"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-bzip2-1.0.8-4-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "fa2198d8b839edad658a38a364a90036439ccade817f450085be2a65c0f7fe5b",
+        "pkgbuildSHA256": "a82348d211ec09835b8d77de2e98d3153831a9389cdaf6cb8cfadf711096aa24"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-cc-libs",
+      "version": "16.2.0-7",
+      "licenses": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "upstream": [
+        "https://gcc.gnu.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-cc-libs-16.2.0-7-any.pkg.tar.zst",
+        "sha256": "bf7dea230d49527d4634cb959a9e500b0f15f44e8ccfc690b99cba2299f17797",
+        "bytes": 2359,
+        "package": "mingw-w64-ucrt-x86_64-cc-libs",
+        "version": "16.2.0-7",
+        "license": [
+          "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+        ],
+        "upstream": [
+          "https://gcc.gnu.org"
+        ],
+        "base": [
+          "mingw-w64-gcc"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-cc-libs-16.2.0-7-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "64e444756ebc1727c752b790f599e7ed4bb9cb6ba0b94472cb073a0f01b88e4e",
+        "pkgbuildSHA256": "85344424bac9cbfb1da110d4c75989a69ff1a773d150b8ac8f339a9f2c41d0cc"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-crt",
+      "version": "14.0.0.r757.g7dceb7d77-1",
+      "licenses": [
+        "spdx:ZPL-2.1"
+      ],
+      "upstream": [
+        "https://www.mingw-w64.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-crt-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "sha256": "bd0c82240ee7db0b6f22179ac06b89402d8361641f1e8691641e4bbaab757707",
+        "bytes": 4087642,
+        "package": "mingw-w64-ucrt-x86_64-crt",
+        "version": "14.0.0.r757.g7dceb7d77-1",
+        "license": [
+          "spdx:ZPL-2.1"
+        ],
+        "upstream": [
+          "https://www.mingw-w64.org/"
+        ],
+        "base": [
+          "mingw-w64-crt"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-crt-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "2a0664f99b58de1c136f624347c47a1bc542caaef82f99204d92e2f8bd063a28",
+        "pkgbuildSHA256": "b7e251bf8c79f1107ea92778c5dab16e6ddf1d56c7da98aa4777998cb90a388c"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-expat",
+      "version": "2.11.0-1",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://libexpat.github.io/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-expat-2.11.0-1-any.pkg.tar.zst",
+        "sha256": "7bdbb4069fa5540252e03dd91e4914278d1f3735514da7adf45396fba071e7a7",
+        "bytes": 205658,
+        "package": "mingw-w64-ucrt-x86_64-expat",
+        "version": "2.11.0-1",
+        "license": [
+          "spdx:MIT"
+        ],
+        "upstream": [
+          "https://libexpat.github.io/"
+        ],
+        "base": [
+          "mingw-w64-expat"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-expat-2.11.0-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "d01e892480d77e115efa4cc0b574a6bafd3b0a1bf54d43926015fe86ab406c0d",
+        "pkgbuildSHA256": "152db174c1e06c6f6a85e5823c926243b3a294cb54342b4392ef9f6aeb24eb9c"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-gcc",
+      "version": "16.2.0-7",
+      "licenses": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "upstream": [
+        "https://gcc.gnu.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-gcc-16.2.0-7-any.pkg.tar.zst",
+        "sha256": "c7c5ac5a7413e9a3b5afa367288568058dcecce8fdd690059c5bbfa07def01b9",
+        "bytes": 48090750,
+        "package": "mingw-w64-ucrt-x86_64-gcc",
+        "version": "16.2.0-7",
+        "license": [
+          "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+        ],
+        "upstream": [
+          "https://gcc.gnu.org"
+        ],
+        "base": [
+          "mingw-w64-gcc"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-gcc-16.2.0-7-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "f92a97612cf810b3f605fbe19d251bd8ea10058e73ebf5146597bd74ad563ffa",
+        "pkgbuildSHA256": "85344424bac9cbfb1da110d4c75989a69ff1a773d150b8ac8f339a9f2c41d0cc"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-gettext-runtime",
+      "version": "1.0-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later AND LGPL-2.1-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/gettext/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst",
+        "sha256": "ba693dda4ac375af76ce481ff3a6e7481286546cc7dc6d56c7021dae34084157",
+        "bytes": 417977,
+        "package": "mingw-w64-ucrt-x86_64-gettext-runtime",
+        "version": "1.0-1",
+        "license": [
+          "spdx:GPL-3.0-or-later AND LGPL-2.1-or-later"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/gettext/"
+        ],
+        "base": [
+          "mingw-w64-gettext"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "4754e870d55cacb5e7e3707313b68edb29d2598cc7a1ee399c74715007f38c4d",
+        "pkgbuildSHA256": "853ef80a50588f29355722a4513f24cf1a5f8de06e0b5ee326580464db539741"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-gmp",
+      "version": "6.3.0-2",
+      "licenses": [
+        "LGPL3",
+        "GPL"
+      ],
+      "upstream": [
+        "https://gmplib.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-gmp-6.3.0-2-any.pkg.tar.zst",
+        "sha256": "e82a75968a556484a50084578238a84eb60fb93e34986fd6695c537975bd39ea",
+        "bytes": 592359,
+        "package": "mingw-w64-ucrt-x86_64-gmp",
+        "version": "6.3.0-2",
+        "license": [
+          "LGPL3",
+          "GPL"
+        ],
+        "upstream": [
+          "https://gmplib.org/"
+        ],
+        "base": [
+          "mingw-w64-gmp"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-gmp-6.3.0-2-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "99d2b95269ef099bdc8f3dd0e3db8a9171346e4076bfe0c0c58855d7b97220ff",
+        "pkgbuildSHA256": "b9d3bb2b5b12cb0fc47c4dc17a9a2aa82513236eaefa34c8dfc57dd0d92bc42a"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-headers",
+      "version": "14.0.0.r757.g7dceb7d77-1",
+      "licenses": [
+        "spdx:ZPL-2.1 AND LGPL-2.1-or-later"
+      ],
+      "upstream": [
+        "https://www.mingw-w64.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-headers-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "sha256": "cf5d90a396ccbbb54bf28031102f7682f3431f7410dacf66011fa36c5166a740",
+        "bytes": 6881992,
+        "package": "mingw-w64-ucrt-x86_64-headers",
+        "version": "14.0.0.r757.g7dceb7d77-1",
+        "license": [
+          "spdx:ZPL-2.1 AND LGPL-2.1-or-later"
+        ],
+        "upstream": [
+          "https://www.mingw-w64.org/"
+        ],
+        "base": [
+          "mingw-w64-headers"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-headers-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "637538e3d8ee86776cae1c3a9b38d3eca139b0639d447460cb7a58be69c6bab2",
+        "pkgbuildSHA256": "d94ac013087ff7ec3339e40892635aa357b366790c520413e285588d8714b3c6"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-isl",
+      "version": "0.28-1",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://libisl.sourceforge.io/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-isl-0.28-1-any.pkg.tar.zst",
+        "sha256": "8594e01a253d5a72646c586cf5a1626c1b1c2be7c30060fe67abd9bebe3fe223",
+        "bytes": 1540719,
+        "package": "mingw-w64-ucrt-x86_64-isl",
+        "version": "0.28-1",
+        "license": [
+          "spdx:MIT"
+        ],
+        "upstream": [
+          "https://libisl.sourceforge.io/"
+        ],
+        "base": [
+          "mingw-w64-isl"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-isl-0.28-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "7154a96c9936f5d00504ae012c74a82cd15f094d925e0cf1a17b7a2bf1be11a6",
+        "pkgbuildSHA256": "e553d3a88f8f9122f1d7a4671b5db390fabff475422490308ac7eb2553aac968"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libffi",
+      "version": "3.8.2-1",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://sourceware.org/libffi"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libffi-3.8.2-1-any.pkg.tar.zst",
+        "sha256": "98ed8f3a3b94bae0cd011bb8fbc640dc0549e5d3f42091c153850b218f4e1e96",
+        "bytes": 48056,
+        "package": "mingw-w64-ucrt-x86_64-libffi",
+        "version": "3.8.2-1",
+        "license": [
+          "spdx:MIT"
+        ],
+        "upstream": [
+          "https://sourceware.org/libffi"
+        ],
+        "base": [
+          "mingw-w64-libffi"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libffi-3.8.2-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "113445f7aa76e4c1a78ea065cec311851f05e53789d878ba0a6d86ad2a5b845e",
+        "pkgbuildSHA256": "9b7bf29f89d62b951328ceeb06d074b93dcce8e9469e580aece245daaee52c99"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libgcc",
+      "version": "16.2.0-7",
+      "licenses": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "upstream": [
+        "https://gcc.gnu.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libgcc-16.2.0-7-any.pkg.tar.zst",
+        "sha256": "bc0ae31c582e0847964b4c8c4b55bb2404a9b7ddce7ebf0b176b6693b76e0c62",
+        "bytes": 77135,
+        "package": "mingw-w64-ucrt-x86_64-libgcc",
+        "version": "16.2.0-7",
+        "license": [
+          "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+        ],
+        "upstream": [
+          "https://gcc.gnu.org"
+        ],
+        "base": [
+          "mingw-w64-gcc"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libgcc-16.2.0-7-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "7067642bd6062ae90293742f1475a904fbdf4916dbacb4570f8ddf2ff3fff60a",
+        "pkgbuildSHA256": "85344424bac9cbfb1da110d4c75989a69ff1a773d150b8ac8f339a9f2c41d0cc"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libiconv",
+      "version": "1.19.1-1",
+      "licenses": [
+        "spdx:LGPL-2.1-or-later",
+        "documentation:spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/libiconv/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+        "sha256": "8a45dc317a285a036bddd79e01505d67b79e44ff49fc3f6e7177a5ea98d098cf",
+        "bytes": 742799,
+        "package": "mingw-w64-ucrt-x86_64-libiconv",
+        "version": "1.19.1-1",
+        "license": [
+          "spdx:LGPL-2.1-or-later",
+          "documentation:spdx:GPL-3.0-or-later"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/libiconv/"
+        ],
+        "base": [
+          "mingw-w64-libiconv"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "2090df1911c3adbe74fc01b5cb200c07c5fe44f14984450ced85f1dec84ad7fe",
+        "pkgbuildSHA256": "f3956b46a5197680575f1da66209e9ccec78942a7bf6aea736d015706c5a33f1"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libstdc++",
+      "version": "16.2.0-7",
+      "licenses": [
+        "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+      ],
+      "upstream": [
+        "https://gcc.gnu.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libstdc++-16.2.0-7-any.pkg.tar.zst",
+        "sha256": "4dd4b216b0e92ffa160127dd50620372609e98cb219ff1c5dcb9b3fbfe153253",
+        "bytes": 795665,
+        "package": "mingw-w64-ucrt-x86_64-libstdc++",
+        "version": "16.2.0-7",
+        "license": [
+          "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later"
+        ],
+        "upstream": [
+          "https://gcc.gnu.org"
+        ],
+        "base": [
+          "mingw-w64-gcc"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libstdc++-16.2.0-7-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "709ffd4705a84c99f7cc99eb61d88566ef9754831b3db7d456e905826e4605b7",
+        "pkgbuildSHA256": "85344424bac9cbfb1da110d4c75989a69ff1a773d150b8ac8f339a9f2c41d0cc"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libsystre",
+      "version": "1.0.2-3",
+      "licenses": [
+        "spdx:BSD-2-Clause"
+      ],
+      "upstream": [
+        "https://github.com/msys2/MINGW-packages/tree/master/mingw-w64-libsystre"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libsystre-1.0.2-3-any.pkg.tar.zst",
+        "sha256": "62f564b1395d4862db1599b77f6588c32de5c80936845751cf369b31eee1560b",
+        "bytes": 8603,
+        "package": "mingw-w64-ucrt-x86_64-libsystre",
+        "version": "1.0.2-3",
+        "license": [
+          "spdx:BSD-2-Clause"
+        ],
+        "upstream": [
+          "https://github.com/msys2/MINGW-packages/tree/master/mingw-w64-libsystre"
+        ],
+        "base": [
+          "mingw-w64-libsystre"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libsystre-1.0.2-3-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "309e932a109cf308d03005f82c91786714e222904c499c6d164d0f1456de513f",
+        "pkgbuildSHA256": "1271aa770a2d482fad3e59041202f84af10c47c11bbc9f05238a7f989d53c7ca"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libtre",
+      "version": "0.9.0-2",
+      "licenses": [
+        "BSD"
+      ],
+      "upstream": [
+        "https://github.com/laurikari/tre"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libtre-0.9.0-2-any.pkg.tar.zst",
+        "sha256": "d50f22545c50d7c0cd584474bba83f0c7a2cd8aab1aed1ad6c1f9c6452f3c4fc",
+        "bytes": 82227,
+        "package": "mingw-w64-ucrt-x86_64-libtre",
+        "version": "0.9.0-2",
+        "license": [
+          "BSD"
+        ],
+        "upstream": [
+          "https://github.com/laurikari/tre"
+        ],
+        "base": [
+          "mingw-w64-libtre"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libtre-0.9.0-2-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "35f28b414e9c1b0ee8c30d0736c0914a17c691317a358b3f9db62b0041bc8e9a",
+        "pkgbuildSHA256": "ec61d6a51cce96a5059380b24c5f2caf44d4b7728a0f9b9313e7a782aa7fa55c"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-libwinpthread",
+      "version": "14.0.0.r757.g7dceb7d77-1",
+      "licenses": [
+        "spdx:MIT AND BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://www.mingw-w64.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "sha256": "98b2130ef54b1ea4bddabd28e8764ae46f2f60b34997152c21ef88711bc191f4",
+        "bytes": 34270,
+        "package": "mingw-w64-ucrt-x86_64-libwinpthread",
+        "version": "14.0.0.r757.g7dceb7d77-1",
+        "license": [
+          "spdx:MIT AND BSD-3-Clause"
+        ],
+        "upstream": [
+          "https://www.mingw-w64.org/"
+        ],
+        "base": [
+          "mingw-w64-winpthreads"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "7bab203f2f0a4fc3f8541bfdce88c9df006f15fe7a1706f54049fe6b82a18801",
+        "pkgbuildSHA256": "3d0314393f6301689d75ad1fc055e2a2b3e5d2e97e22b5cc4bf3bdeef714e540"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-meson",
+      "version": "1.12.1-3",
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "upstream": [
+        "https://mesonbuild.com/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-meson-1.12.1-3-any.pkg.tar.zst",
+        "sha256": "72a017052664217a4a5d4e378ab6aaf938afbaa4d7895e4c00a5a035801fcaf3",
+        "bytes": 2541064,
+        "package": "mingw-w64-ucrt-x86_64-meson",
+        "version": "1.12.1-3",
+        "license": [
+          "spdx:Apache-2.0"
+        ],
+        "upstream": [
+          "https://mesonbuild.com/"
+        ],
+        "base": [
+          "mingw-w64-meson"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-meson-1.12.1-3-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "48607ef5948849928f84c5a374ecf2e79779d6af4fc3b005dde4c4e1d8c730ef",
+        "pkgbuildSHA256": "534288cacdd5488ec68b65a5f789bfd0a2680b2c5c0241ed78925533bec3a6d8"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-mpc",
+      "version": "1.4.1-1",
+      "licenses": [
+        "spdx:LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.multiprecision.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-mpc-1.4.1-1-any.pkg.tar.zst",
+        "sha256": "f06556e811c711ce91609484e31d358e4f495811ba29813bf2284a3b236d82ce",
+        "bytes": 139585,
+        "package": "mingw-w64-ucrt-x86_64-mpc",
+        "version": "1.4.1-1",
+        "license": [
+          "spdx:LGPL-3.0-or-later"
+        ],
+        "upstream": [
+          "https://www.multiprecision.org"
+        ],
+        "base": [
+          "mingw-w64-mpc"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-mpc-1.4.1-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "c6816cce004dfe57f976a60bdac037a52c7dbf29a4ee0f8085acca13b26cb5a0",
+        "pkgbuildSHA256": "6779f6aea6f6c80219cc0d31fc840f88b074e28296bd315460793d60665c5ff7"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-mpdecimal",
+      "version": "4.0.1-3",
+      "licenses": [
+        "spdx:BSD-2-Clause"
+      ],
+      "upstream": [
+        "https://www.bytereef.org/mpdecimal/index.html"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-mpdecimal-4.0.1-3-any.pkg.tar.zst",
+        "sha256": "abf25c3869ba5e5bc3b69fdeb6cd49b060fc1a64d0d2de10918adeae9630a68d",
+        "bytes": 158639,
+        "package": "mingw-w64-ucrt-x86_64-mpdecimal",
+        "version": "4.0.1-3",
+        "license": [
+          "spdx:BSD-2-Clause"
+        ],
+        "upstream": [
+          "https://www.bytereef.org/mpdecimal/index.html"
+        ],
+        "base": [
+          "mingw-w64-mpdecimal"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-mpdecimal-4.0.1-3-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "57bacb0a38597c8973b6fb3592b8e7ebc6a1b7751a474f366de1337763ece710",
+        "pkgbuildSHA256": "d5c145e734af93c89ab6326184d807e3cfce3338be59679ed71c86bd0b14d09f"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-mpfr",
+      "version": "4.2.2-3",
+      "licenses": [
+        "spdx:LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.mpfr.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-mpfr-4.2.2-3-any.pkg.tar.zst",
+        "sha256": "6b70a275d2ec75c70aa50a236c218e6b7ee9a5ab4c6d52cb0b580267b7d200fe",
+        "bytes": 553765,
+        "package": "mingw-w64-ucrt-x86_64-mpfr",
+        "version": "4.2.2-3",
+        "license": [
+          "spdx:LGPL-3.0-or-later"
+        ],
+        "upstream": [
+          "https://www.mpfr.org"
+        ],
+        "base": [
+          "mingw-w64-mpfr"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-mpfr-4.2.2-3-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "6eb04885039d85bbf17a932840fc54aca8b871545711347c04309dcc840e11cd",
+        "pkgbuildSHA256": "6ffc49a5e6194f63c2514fa789b849a572de8b6b84e0cfa6b085397506308dac"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-ncurses",
+      "version": "6.6-5",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/ncurses/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-ncurses-6.6-5-any.pkg.tar.zst",
+        "sha256": "1b06207bdd4fb14f9d227775d29527ffc06bb75d7457a4796e00c6480677c432",
+        "bytes": 1600511,
+        "package": "mingw-w64-ucrt-x86_64-ncurses",
+        "version": "6.6-5",
+        "license": [
+          "spdx:MIT"
+        ],
+        "upstream": [
+          "https://www.gnu.org/software/ncurses/"
+        ],
+        "base": [
+          "mingw-w64-ncurses"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-ncurses-6.6-5-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "f91af99a2ff434aabfb4db3ded15c18e3abeca5613f44b2ede25bcd9a71b1ae9",
+        "pkgbuildSHA256": "0625b4cb40c8ea9fc6b15d607b4562a2f06a87301e7bc26b4f7cbc27e8648be3"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-ninja",
+      "version": "1.13.2-1",
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "upstream": [
+        "https://ninja-build.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-ninja-1.13.2-1-any.pkg.tar.zst",
+        "sha256": "514685563a84a6ebddbbeee7bbafae5f3994e363c49364fc4507fabcaa049f2b",
+        "bytes": 190474,
+        "package": "mingw-w64-ucrt-x86_64-ninja",
+        "version": "1.13.2-1",
+        "license": [
+          "spdx:Apache-2.0"
+        ],
+        "upstream": [
+          "https://ninja-build.org"
+        ],
+        "base": [
+          "mingw-w64-ninja"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-ninja-1.13.2-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "9f3d4a41aa2d51569cdebb38561aa80976d72434f79d4872b86f5ad95cc4dace",
+        "pkgbuildSHA256": "221e87378dddef2efb1f1580630295a60abe7de12b559042f63053cc788c0cfc"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-openssl",
+      "version": "4.1.0-1",
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "upstream": [
+        "https://openssl-library.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-openssl-4.1.0-1-any.pkg.tar.zst",
+        "sha256": "e4b35719e68c9d27ec0c36b6f38a16970dd875554401ef35e14c6d35ad2a9429",
+        "bytes": 8481931,
+        "package": "mingw-w64-ucrt-x86_64-openssl",
+        "version": "4.1.0-1",
+        "license": [
+          "spdx:Apache-2.0"
+        ],
+        "upstream": [
+          "https://openssl-library.org"
+        ],
+        "base": [
+          "mingw-w64-openssl"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-openssl-4.1.0-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "db75d913b8318876b4dbbe817b5395c35b97da0641393713828429b288c2bac5",
+        "pkgbuildSHA256": "2bb951d72f48d1ea61df1a32f1ab0319edbcc8c1c552b3df93b21bdd589f4e52"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-pcre2",
+      "version": "10.49-2",
+      "licenses": [
+        "spdx:BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://pcre.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-pcre2-10.49-2-any.pkg.tar.zst",
+        "sha256": "44ca7a873b71f1e6ce2b7b671d60bc067249009bd6c732733caa822153ebc4f9",
+        "bytes": 1444896,
+        "package": "mingw-w64-ucrt-x86_64-pcre2",
+        "version": "10.49-2",
+        "license": [
+          "spdx:BSD-3-Clause"
+        ],
+        "upstream": [
+          "https://pcre.org/"
+        ],
+        "base": [
+          "mingw-w64-pcre2"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-pcre2-10.49-2-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "5348d7ce32257b04ecde304fcb2a03298a452786940f883fc3e0bd075cc233ca",
+        "pkgbuildSHA256": "84a6c8899b4ff68a726340e1bc391b0f20432e3223bb5029c7600178dab7c547"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-pkgconf",
+      "version": "1~3.0.11-2",
+      "licenses": [
+        "spdx:ISC"
+      ],
+      "upstream": [
+        "https://pkgconf.org"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-pkgconf-1~3.0.11-2-any.pkg.tar.zst",
+        "sha256": "68c157c7c19f9015b6b0b65cfef16046da6dd628aea816e2cdfe385b710263ad",
+        "bytes": 149408,
+        "package": "mingw-w64-ucrt-x86_64-pkgconf",
+        "version": "1~3.0.11-2",
+        "license": [
+          "spdx:ISC"
+        ],
+        "upstream": [
+          "https://pkgconf.org"
+        ],
+        "base": [
+          "mingw-w64-pkgconf"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-pkgconf-1~3.0.11-2-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "01c0a5492356b5ed2de36a31568a6bb4e25aee529fb8827bf231c6dcbdba5eda",
+        "pkgbuildSHA256": "b9506ebf46a3dd2fd43a40e7246ac5263c425573a39004b335a8465d82eddcf4"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-python",
+      "version": "3.14.10-4",
+      "licenses": [
+        "spdx:PSF-2.0"
+      ],
+      "upstream": [
+        "https://www.python.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-python-3.14.10-4-any.pkg.tar.zst",
+        "sha256": "d732afaa3576d3c46d1760ad33ec4f3c7e6a39240891f09026b341bbd049aed8",
+        "bytes": 27925628,
+        "package": "mingw-w64-ucrt-x86_64-python",
+        "version": "3.14.10-4",
+        "license": [
+          "spdx:PSF-2.0"
+        ],
+        "upstream": [
+          "https://www.python.org/"
+        ],
+        "base": [
+          "mingw-w64-python"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-python-3.14.10-4-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "b4cab407a032dc1485a55ee17c6bb2aeb3c740c8fe89be98e6030f8297c848c0",
+        "pkgbuildSHA256": "67520abb831f5396193f4dfca2a3cd904a62c0a048bf11a540061efaf8ac7b9b"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-sqlite",
+      "version": "3.54.1-2",
+      "licenses": [
+        "PublicDomain"
+      ],
+      "upstream": [
+        "https://www.sqlite.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-sqlite-3.54.1-2-any.pkg.tar.zst",
+        "sha256": "be8941784d708ddd25b8702b32b194704233edb859ba4e6e6e109a51a3836c10",
+        "bytes": 2482863,
+        "package": "mingw-w64-ucrt-x86_64-sqlite",
+        "version": "3.54.1-2",
+        "license": [
+          "PublicDomain"
+        ],
+        "upstream": [
+          "https://www.sqlite.org/"
+        ],
+        "base": [
+          "mingw-w64-sqlite"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-sqlite-3.54.1-2-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "9f8c11938b929becbd8612e5d02252d8c2fd2b1fc1e0999c9933c6e1da99d8f7",
+        "pkgbuildSHA256": "c0081315129fe2a0b7bab120e61695520ec4df917fc5faaa58ddc5f6b279bd37"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-tcl",
+      "version": "8.6.18-1",
+      "licenses": [
+        "custom"
+      ],
+      "upstream": [
+        "https://tcl-lang.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-tcl-8.6.18-1-any.pkg.tar.zst",
+        "sha256": "0c3a50ea5be8c5190e58a1fdc46c09f8113ad1b855745875646b7a78a02215df",
+        "bytes": 2805892,
+        "package": "mingw-w64-ucrt-x86_64-tcl",
+        "version": "8.6.18-1",
+        "license": [
+          "custom"
+        ],
+        "upstream": [
+          "https://tcl-lang.org/"
+        ],
+        "base": [
+          "mingw-w64-tcl"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-tcl-8.6.18-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "8371e770940696421ba337a12a409e31f811a8a3503556a87969c7b42687ada6",
+        "pkgbuildSHA256": "42031fb8de7b2492df5105307db02fb64e762dc8496307962215ebe587224edc"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-tk",
+      "version": "8.6.18-1",
+      "licenses": [
+        "custom"
+      ],
+      "upstream": [
+        "https://tcl-lang.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-tk-8.6.18-1-any.pkg.tar.zst",
+        "sha256": "bfa011886032962833ddc93ae9b508798ec56625b9093cc6d0ff5c95507c79c6",
+        "bytes": 2122449,
+        "package": "mingw-w64-ucrt-x86_64-tk",
+        "version": "8.6.18-1",
+        "license": [
+          "custom"
+        ],
+        "upstream": [
+          "https://tcl-lang.org/"
+        ],
+        "base": [
+          "mingw-w64-tk"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-tk-8.6.18-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "0d0ceada83de2ae3efd4cc000dae537b476648496fff9d5ae9737a3e4526dfa8",
+        "pkgbuildSHA256": "ab0b86b31a579f80d96e3bb4defa72f1c048baf99cd85751da8e229c53340fee"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-tzdata",
+      "version": "2026f-1",
+      "licenses": [
+        "custom: public domain"
+      ],
+      "upstream": [
+        "https://www.iana.org/time-zones"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-tzdata-2026f-1-any.pkg.tar.zst",
+        "sha256": "dd8af2f770b3241d8c299343c12cd4d7e3b94c47195608158d28788a01575323",
+        "bytes": 225917,
+        "package": "mingw-w64-ucrt-x86_64-tzdata",
+        "version": "2026f-1",
+        "license": [
+          "custom: public domain"
+        ],
+        "upstream": [
+          "https://www.iana.org/time-zones"
+        ],
+        "base": [
+          "mingw-w64-tzdata"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-tzdata-2026f-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "bb37a04bfccf491f157a3d3e5a80f16347d79cf95a54781c27f1dc89f6b729f9",
+        "pkgbuildSHA256": "712037750142e4be5a73150d809758012b1f92630c26b6ff5201b1e381f3ee70"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-windows-default-manifest",
+      "version": "20260815-1",
+      "licenses": [
+        "custom:Public Domain"
+      ],
+      "upstream": [],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-windows-default-manifest-20260815-1-any.pkg.tar.zst",
+        "sha256": "b39039f754a600cc0dec49df7d675a59a3cb2b63691d91b4ae60735ee7075eca",
+        "bytes": 2652,
+        "package": "mingw-w64-ucrt-x86_64-windows-default-manifest",
+        "version": "20260815-1",
+        "license": [
+          "custom:Public Domain"
+        ],
+        "upstream": [
+          ""
+        ],
+        "base": [
+          "mingw-w64-windows-default-manifest"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-windows-default-manifest-20260815-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "e3d5eeee4fc45230c973bb8f08bd1fb3e0cd97846ffbe0a34c4ca54cc09a84fb",
+        "pkgbuildSHA256": "c01b38f7f32970b42d2c9ab834d35eb69fb71a0f3de30a0340ce30e40cd203e8"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-wineditline",
+      "version": "2.208-1",
+      "licenses": [
+        "spdx:BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://mingweditline.sourceforge.io/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-wineditline-2.208-1-any.pkg.tar.zst",
+        "sha256": "b07b34de1669e16cfd6743691914f5a66ad4013500bbf0e4c7a7644046ae7b1c",
+        "bytes": 61123,
+        "package": "mingw-w64-ucrt-x86_64-wineditline",
+        "version": "2.208-1",
+        "license": [
+          "spdx:BSD-3-Clause"
+        ],
+        "upstream": [
+          "https://mingweditline.sourceforge.io/"
+        ],
+        "base": [
+          "mingw-w64-wineditline"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-wineditline-2.208-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "cc5cf21469088fd975b540e0c66db5eb46d96d012a90998caf27dcee8d700d1f",
+        "pkgbuildSHA256": "7212aeb5b6a10d437f997748595176dc6dfe7b2a61b52996c974bc78faa35d93"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-winpthreads",
+      "version": "14.0.0.r757.g7dceb7d77-1",
+      "licenses": [
+        "spdx:MIT AND BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://www.mingw-w64.org/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-winpthreads-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "sha256": "141213bbf6f2ea64da920a4325dff6aab0999329a28c425954768e5567ea935e",
+        "bytes": 46317,
+        "package": "mingw-w64-ucrt-x86_64-winpthreads",
+        "version": "14.0.0.r757.g7dceb7d77-1",
+        "license": [
+          "spdx:MIT AND BSD-3-Clause"
+        ],
+        "upstream": [
+          "https://www.mingw-w64.org/"
+        ],
+        "base": [
+          "mingw-w64-winpthreads"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-winpthreads-14.0.0.r757.g7dceb7d77-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "16a5e9ef67c53fb2bea12ddaea283d852744b3bc4f941ca524834d406b41057c",
+        "pkgbuildSHA256": "3d0314393f6301689d75ad1fc055e2a2b3e5d2e97e22b5cc4bf3bdeef714e540"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-xz",
+      "version": "5.8.4-1",
+      "licenses": [
+        "spdx:0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://tukaani.org/xz"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-xz-5.8.4-1-any.pkg.tar.zst",
+        "sha256": "a9d771f816d8c0c5bde152ffb27a687ede91079b8e77e5b8297efa3b5a835934",
+        "bytes": 905211,
+        "package": "mingw-w64-ucrt-x86_64-xz",
+        "version": "5.8.4-1",
+        "license": [
+          "spdx:0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later"
+        ],
+        "upstream": [
+          "https://tukaani.org/xz"
+        ],
+        "base": [
+          "mingw-w64-xz"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-xz-5.8.4-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "eb53b483e5b52e605082196af6649f119f0193f82de724989da39fd429ca5bd2",
+        "pkgbuildSHA256": "b93950051015573095f0d9cd50428ed6dd80d726c2786a2eeef005257888b3ba"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-zlib",
+      "version": "1.4-2",
+      "licenses": [
+        "spdx:Zlib"
+      ],
+      "upstream": [
+        "https://www.zlib.net/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-zlib-1.4-2-any.pkg.tar.zst",
+        "sha256": "172541cf5e2391a402f092104988699b0163129d22be1d6b4b201bfb84af6fcf",
+        "bytes": 889083,
+        "package": "mingw-w64-ucrt-x86_64-zlib",
+        "version": "1.4-2",
+        "license": [
+          "spdx:Zlib"
+        ],
+        "upstream": [
+          "https://www.zlib.net/"
+        ],
+        "base": [
+          "mingw-w64-zlib"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-zlib-1.4-2-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "b0567f5c3451e7bb855d385b18916d683f6f31e30f2821db6892211193644891",
+        "pkgbuildSHA256": "0b3e1662608719a4a2f32134de74d361e39a2609d610a3cf0ed89b04104f61d4"
+      }
+    },
+    {
+      "name": "mingw-w64-ucrt-x86_64-zstd",
+      "version": "1.6.0-1",
+      "licenses": [
+        "spdx:BSD-3-Clause OR GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://facebook.github.io/zstd/"
+      ],
+      "archive": {
+        "file": "mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst",
+        "sha256": "d3595d9ea9f2f8dc40c497c7386a4a666479833d9b46cc3a4ea8b70cf524e0e5",
+        "bytes": 564732,
+        "package": "mingw-w64-ucrt-x86_64-zstd",
+        "version": "1.6.0-1",
+        "license": [
+          "spdx:BSD-3-Clause OR GPL-2.0-or-later"
+        ],
+        "upstream": [
+          "https://facebook.github.io/zstd/"
+        ],
+        "base": [
+          "mingw-w64-zstd"
+        ],
+        "source": "https://repo.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "87baf55512a58a04175320801ba8abeabc5d2a57cafe2ef1b49b3c5d3c55ef3d",
+        "pkgbuildSHA256": "9558d19c21bf65bf624ace7b16dae56dbbbef8c48cc08ce973753491d9f9a7ab"
+      }
+    },
+    {
+      "name": "mintty",
+      "version": "1~3.8.3-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://mintty.github.io"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "mpfr",
+      "version": "4.2.2-1",
+      "licenses": [
+        "spdx:LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.mpfr.org/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "msys2-keyring",
+      "version": "1~20260814-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://github.com/msys2/MSYS2-keyring"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "msys2-launcher",
+      "version": "1.5-3",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "msys2-runtime",
+      "version": "3.6.12-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.cygwin.com/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "nano",
+      "version": "9.3-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.nano-editor.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "nasm",
+      "version": "3.02-1",
+      "licenses": [
+        "spdx:BSD-2-Clause"
+      ],
+      "upstream": [
+        "https://www.nasm.us/"
+      ],
+      "archive": {
+        "file": "nasm-3.02-1-x86_64.pkg.tar.zst",
+        "sha256": "1ab3d9d7f86f57a66cc506799648527b9215c3eb1b7bd404d886d59b503a05b7",
+        "bytes": 420069,
+        "package": "nasm",
+        "version": "3.02-1",
+        "license": [
+          "spdx:BSD-2-Clause"
+        ],
+        "upstream": [
+          "https://www.nasm.us/"
+        ],
+        "base": [
+          "nasm"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/nasm-3.02-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "945695a7d715c5c01519493be751cd36a22fb993a5a7069bff0a2a5a83ff7dc9",
+        "pkgbuildSHA256": "181555c31180b151e33e3d5ae26ff7f04153e339bed6ed0a303b563689ef3f94"
+      }
+    },
+    {
+      "name": "ncurses",
+      "version": "6.6-2",
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/ncurses/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "nettle",
+      "version": "4.0-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later OR LGPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.lysator.liu.se/~nisse/nettle/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "openssl",
+      "version": "4.1.0-1",
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "upstream": [
+        "https://openssl-library.org"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "p11-kit",
+      "version": "0.26.6-1",
+      "licenses": [
+        "spdx:BSD-3-Clause"
+      ],
+      "upstream": [
+        "https://p11-glue.freedesktop.org/p11-kit.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "pacman",
+      "version": "6.1.0-31",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.archlinux.org/pacman/"
+      ],
+      "archive": {
+        "file": "pacman-6.1.0-31-x86_64.pkg.tar.zst",
+        "sha256": "0270d9f921ac11393b86a8e5ce435c56194758985d258f21cec8803cb8090193",
+        "bytes": 5798449,
+        "package": "pacman",
+        "version": "6.1.0-31",
+        "license": [
+          "spdx:GPL-2.0-or-later"
+        ],
+        "upstream": [
+          "https://www.archlinux.org/pacman/"
+        ],
+        "base": [
+          "pacman"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/pacman-6.1.0-31-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "0ce4dbe8c8fdb00855265b624f675794b68769f54c152451a410393113c7a22a",
+        "pkgbuildSHA256": "23c219cbe189331b3c730fb8b580c7ae3715cc0863ec370d6c48b143cff698d8"
+      }
+    },
+    {
+      "name": "pacman-contrib",
+      "version": "1.13.1-2",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://gitlab.archlinux.org/pacman/pacman-contrib"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "pacman-mirrors",
+      "version": "20260129-1",
+      "licenses": [
+        "GPL"
+      ],
+      "upstream": [
+        "https://www.msys2.org/dev/mirrors/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "perl",
+      "version": "5.44.0-1",
+      "licenses": [
+        "spdx:Artistic-1.0-Perl OR GPL-1.0-or-later"
+      ],
+      "upstream": [
+        "https://www.perl.org/"
+      ],
+      "archive": {
+        "file": "perl-5.44.0-1-x86_64.pkg.tar.zst",
+        "sha256": "ac867944ae3ba31d50893acf8e77d03584cd8756a61d89778b8c8db8835e420b",
+        "bytes": 7602991,
+        "package": "perl",
+        "version": "5.44.0-1",
+        "license": [
+          "spdx:Artistic-1.0-Perl OR GPL-1.0-or-later"
+        ],
+        "upstream": [
+          "https://www.perl.org/"
+        ],
+        "base": [
+          "perl"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/perl-5.44.0-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "c68b35d480794d2f474eaeb0e7fffb0169bdd6d85f702d054d8ecc613ac2a45e",
+        "pkgbuildSHA256": "5fa6ed5fba549365cb097513b468f2137e1e1b8fb60f01ff9a52e447fe185adf"
+      }
+    },
+    {
+      "name": "pinentry",
+      "version": "1.3.3-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://gnupg.org/related_software/pinentry/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "rebase",
+      "version": "4.6.6-1",
+      "licenses": [
+        "spdx:LicenseRef-Cygwin-rebase"
+      ],
+      "upstream": [
+        "https://www.cygwin.com/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "sed",
+      "version": "4.10-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/sed"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "tar",
+      "version": "1.35-3",
+      "licenses": [
+        "GPL3"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/tar/tar.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "time",
+      "version": "1.10-1",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/directory/time.html"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "tzcode",
+      "version": "2026f-1",
+      "licenses": [
+        "spdx:LicenseRef-tz"
+      ],
+      "upstream": [
+        "https://www.iana.org/time-zones"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "util-linux",
+      "version": "2.42.4-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://www.kernel.org/pub/linux/utils/util-linux/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "wget",
+      "version": "1.25.0-6",
+      "licenses": [
+        "spdx:GPL-3.0-or-later"
+      ],
+      "upstream": [
+        "https://www.gnu.org/software/wget/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "which",
+      "version": "2.25-1",
+      "licenses": [
+        "GPL3"
+      ],
+      "upstream": [
+        "https://savannah.gnu.org/projects/which/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "xz",
+      "version": "5.8.4-1",
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "upstream": [
+        "https://tukaani.org/xz/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "zlib",
+      "version": "1.4-1",
+      "licenses": [
+        "spdx:Zlib"
+      ],
+      "upstream": [
+        "https://www.zlib.net/"
+      ],
+      "bootstrapBundleSHA256": "bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+      "bootstrapBundleURL": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+    },
+    {
+      "name": "zstd",
+      "version": "1.6.0-1",
+      "licenses": [
+        "spdx:BSD-3-Clause OR GPL-2.0-only"
+      ],
+      "upstream": [
+        "https://facebook.github.io/zstd/"
+      ],
+      "archive": {
+        "file": "zstd-1.6.0-1-x86_64.pkg.tar.zst",
+        "sha256": "4e968f732072277bb7503388f8cfb8c4eb0bfa047aaf451bc64e45eccdba887b",
+        "bytes": 95857,
+        "package": "zstd",
+        "version": "1.6.0-1",
+        "license": [
+          "spdx:BSD-3-Clause OR GPL-2.0-only"
+        ],
+        "upstream": [
+          "https://facebook.github.io/zstd/"
+        ],
+        "base": [
+          "zstd"
+        ],
+        "source": "https://repo.msys2.org/msys/x86_64/zstd-1.6.0-1-x86_64.pkg.tar.zst",
+        "signatureVerifiedDuringPacmanInstall": true,
+        "signatureSHA256": "4716ff32bf4fbe07be575625d305618b23da1b443a90d721912028246a4fd5d8",
+        "pkgbuildSHA256": "976abcf56659c40bacff96066a8aadc783a48f116b58b40a60bcc4c40b09d075"
+      }
+    }
+  ],
+  "staticRuntimeArchives": [
+    {
+      "file": "ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc.a",
+      "sha256": "376d159ccf5aa86bdd8642d2a8273ac020f4fc390bf510fb37d3e9ea42a2e34b",
+      "bytes": 3030766,
+      "role": "Toolchain-provided static runtime; linker use must be checked, not a codec dependency"
+    },
+    {
+      "file": "ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc_eh.a",
+      "sha256": "7d6e89561edc61526ce97008062d9556c0234ee7ae42b7eae1f10d5f1279ee92",
+      "bytes": 11726,
+      "role": "Toolchain-provided static runtime; linker use must be checked, not a codec dependency"
+    },
+    {
+      "file": "ucrt64/lib/libwinpthread.a",
+      "sha256": "031bd4eccd635f7543f6515d5772833e8980ffc7aaf1ffea956a547cc5401db1",
+      "bytes": 106356,
+      "role": "Toolchain-provided static runtime; linker use must be checked, not a codec dependency"
+    },
+    {
+      "file": "ucrt64/lib/libmingw32.a",
+      "sha256": "1e0fe6feaac1b5b122b77181062a1b4e3084cf72a452c3189dea73258e35cdac",
+      "bytes": 49158,
+      "role": "Toolchain-provided static runtime; linker use must be checked, not a codec dependency"
+    },
+    {
+      "file": "ucrt64/lib/libmingwex.a",
+      "sha256": "8e99df1d565e0dd97c14595779e1f0b52c57adf806586f303e3691fde5222d8d",
+      "bytes": 556744,
+      "role": "Toolchain-provided static runtime; linker use must be checked, not a codec dependency"
+    }
+  ],
+  "manifestCollectorPython": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "manifestCollectorPythonExeSHA256": "cce21c0e8710e304273e98ac4b2b0f5aceb639acbcd2343cbaa5c4e81619c45b"
+}

@@ -1,0 +1,30 @@
+# Third-party notices
+
+The repository's LICENSE applies to Hamage's own code. It does not replace upstream licenses or grant ownership of FFmpeg, Python, Microsoft, Blender or other third-party work.
+
+## FFmpeg / FFprobe
+
+These standalone executables use a custom **GPL-2.0-or-later** configuration, including --enable-gpl and libx264. Do not describe these binaries as LGPL-only or MIT. They are invoked as separate processes, not linked into the Python helper.
+
+The Stable release ZIP delivers full corresponding source archives for FFmpeg, x264, libvpx, Opus, LAME, dav1d, zlib and bzip2 under ffmpeg-source-build/sources, with pinned hashes, recipes and license texts. The upstream archives are unchanged. GPL/LGPL text and notices are retained. See docs/SOURCE-COMPLIANCE.md.
+
+- FFmpeg: LGPL base; GPL-2.0-or-later for this GPL-enabled combination.
+- x264: GPL-2.0-or-later.
+- LAME: LGPL-2.0-or-later; source supplied for the statically linked library.
+- libvpx and Opus: BSD-style notices and applicable patent grants.
+- dav1d: BSD-2-Clause; zlib: zlib license; bzip2: its permissive license.
+- GCC/MinGW static runtimes: GCC Runtime Library Exception and MinGW/winpthreads notices retained in ffmpeg-source-build/toolchain-license-notices.
+
+## Python helper and installer
+
+CPython 3.14.10 and its bundled components retain LICENSE-PYTHON.txt and licenses/. This includes OpenSSL, Expat, Tcl/Tk, libffi, libtommath, mpdecimal, HACL, zlib/bzip2/XZ and Unicode notices as applicable. Python's Microsoft Distributable Code notice remains in LICENSE-PYTHON.txt. Windows system components such as Crypt32 are supplied by Windows, not relicensed here.
+
+The PyInstaller bootloader retains LICENSE-PYINSTALLER.txt, including its bootloader exception. Historical development-tool notices may be present; their inclusion does not imply those tools are runtime dependencies.
+
+## Screenshots
+
+Actual Hamage UI captures are included. Any visible Sintel thumbnail belongs to the Blender Foundation / Durian project: © copyright Blender Foundation | www.sintel.org, Creative Commons Attribution 3.0. Source/terms: https://durian.blender.org/sharing/ . The film is not bundled; no endorsement is implied. Its content is not relicensed under MIT.
+
+Licenses do not grant codec patent rights or every trademark right. This notice is a distribution inventory, not a blanket legal warranty.
+
+Sintel license URL: https://creativecommons.org/licenses/by/3.0/ .

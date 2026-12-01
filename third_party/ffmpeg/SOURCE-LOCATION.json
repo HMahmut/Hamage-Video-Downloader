@@ -1,0 +1,15 @@
+{
+  "distributionPath": "ffmpeg-source-build/sources",
+  "releaseAsset": "Hamage-Video-Downloader-v1.0-Stable.zip",
+  "completeSourcesAccompanyBinaries": true,
+  "sourceHashes": {
+    "sources/bzip2.tar.gz": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+    "sources/dav1d.tar.gz": "725d0ebe5bd19316aaaeee84a170b0f6f3930fc7cf53fa0c5bbe3c86ba1c2b15",
+    "sources/ffmpeg.tar.gz": "aab7b57247ee1720666494eb857fe779e43ff41284c897ac08f9b64de5b0b3e5",
+    "sources/lame.tar.gz": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb",
+    "sources/libvpx.tar.gz": "073bd6202e4c55c8cb759abbb123aecd4cc8d99f52ba27af790178cfb1108423",
+    "sources/opus.tar.gz": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1",
+    "sources/x264.tar.gz": "7c8ffc4e50ca8ebe2d4a0bff64a9dca7d2449db3bed79f8201d1cc8b61d521ed",
+    "sources/zlib.tar.xz": "4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c"
+  }
+}

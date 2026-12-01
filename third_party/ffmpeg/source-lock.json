@@ -1,0 +1,87 @@
+{
+  "sources": [
+    {
+      "name": "bzip2",
+      "version": "1.0.8",
+      "url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+      "license": "bzip2-1.0.6 permissive license",
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+      "bytes": 810029,
+      "archive": "sources/bzip2.tar.gz"
+    },
+    {
+      "name": "dav1d",
+      "version": "1.5.5",
+      "commit": "6c7bee685677fd997a431302be4fea8ea4017606",
+      "url": "https://codeload.github.com/videolan/dav1d/tar.gz/6c7bee685677fd997a431302be4fea8ea4017606",
+      "license": "BSD-2-Clause",
+      "sha256": "725d0ebe5bd19316aaaeee84a170b0f6f3930fc7cf53fa0c5bbe3c86ba1c2b15",
+      "bytes": 1773416,
+      "archive": "sources/dav1d.tar.gz"
+    },
+    {
+      "name": "ffmpeg",
+      "version": "9.1 release branch b19b76de5528",
+      "commit": "b19b76de5528db185d0887a931957afbb16d3194",
+      "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/b19b76de5528db185d0887a931957afbb16d3194",
+      "license": "GPL-2.0-or-later in this GPL-enabled build; LGPL base",
+      "sha256": "aab7b57247ee1720666494eb857fe779e43ff41284c897ac08f9b64de5b0b3e5",
+      "bytes": 18036323,
+      "archive": "sources/ffmpeg.tar.gz"
+    },
+    {
+      "name": "lame",
+      "version": "4.0",
+      "url": "https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz",
+      "expectedSHA256": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb",
+      "license": "LGPL-2.0-or-later",
+      "sha256": "3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb",
+      "bytes": 1496810,
+      "archive": "sources/lame.tar.gz"
+    },
+    {
+      "name": "libvpx",
+      "version": "1.17.0",
+      "commit": "6df3ec34557879fff673706f4a1d9fbd0f3a6f0e",
+      "url": "https://codeload.github.com/webmproject/libvpx/tar.gz/6df3ec34557879fff673706f4a1d9fbd0f3a6f0e",
+      "license": "BSD-3-Clause and patent grant",
+      "sha256": "073bd6202e4c55c8cb759abbb123aecd4cc8d99f52ba27af790178cfb1108423",
+      "bytes": 5675704,
+      "archive": "sources/libvpx.tar.gz"
+    },
+    {
+      "name": "opus",
+      "version": "1.6.1",
+      "commit": "22244de5a79bd1d6d623c32e72bf1954b56235be",
+      "url": "https://downloads.xiph.org/releases/opus/opus-1.6.1.tar.gz",
+      "expectedSHA256": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1",
+      "license": "BSD-3-Clause and patent grants",
+      "sha256": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1",
+      "bytes": 10472813,
+      "archive": "sources/opus.tar.gz"
+    },
+    {
+      "name": "x264",
+      "version": "upstream revision 0480cb05fa18",
+      "commit": "0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee",
+      "url": "https://code.videolan.org/videolan/x264.git",
+      "archive": "sources/x264.tar.gz",
+      "sha256": "7c8ffc4e50ca8ebe2d4a0bff64a9dca7d2449db3bed79f8201d1cc8b61d521ed",
+      "bytes": 1046497,
+      "license": "GPL-2.0-or-later",
+      "archiveMethod": "git archive --format=tar.gz --prefix=x264/ COMMIT"
+    },
+    {
+      "name": "zlib",
+      "version": "1.4",
+      "url": "https://zlib.net/zlib-1.4.tar.xz",
+      "expectedSHA256": "4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c",
+      "license": "Zlib",
+      "downloadResolvedURL": "https://zlib.net/zlib-1.4.tar.xz",
+      "sha256": "4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c",
+      "bytes": 1320316,
+      "archive": "sources/zlib.tar.xz"
+    }
+  ],
+  "errors": []
+}

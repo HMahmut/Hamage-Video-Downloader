@@ -1,0 +1,39 @@
+{
+  "tag": "2026-11-20",
+  "asset": {
+    "url": "https://api.github.com/repos/msys2/msys2-installer/releases/assets/773338595",
+    "id": 773338595,
+    "node_id": "RA_kwDOBNPIQ84uGDXj",
+    "name": "msys2-base-x86_64-20261120.tar.xz",
+    "label": "",
+    "uploader": {
+      "login": "lazka",
+      "id": 991986,
+      "node_id": "MDQ6VXNlcjk5MTk4Ng==",
+      "avatar_url": "https://avatars.githubusercontent.com/u/991986?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lazka",
+      "html_url": "https://github.com/lazka",
+      "followers_url": "https://api.github.com/users/lazka/followers",
+      "following_url": "https://api.github.com/users/lazka/following{/other_user}",
+      "gists_url": "https://api.github.com/users/lazka/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/lazka/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/lazka/subscriptions",
+      "organizations_url": "https://api.github.com/users/lazka/orgs",
+      "repos_url": "https://api.github.com/users/lazka/repos",
+      "events_url": "https://api.github.com/users/lazka/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/lazka/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "content_type": "application/x-xz",
+    "state": "uploaded",
+    "size": 42463788,
+    "digest": "sha256:bd267f65e3656706d5e3b27d4f7d6c498e8ee3a54fcc3be200b7079bfc01f74a",
+    "download_count": 4305,
+    "created_at": "2026-11-20T21:03:56Z",
+    "updated_at": "2026-11-20T21:04:22Z",
+    "browser_download_url": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.tar.xz"
+  }
+}
