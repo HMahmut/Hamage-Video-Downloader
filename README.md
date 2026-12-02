@@ -4,6 +4,8 @@ A local video download assistant for **Chrome and Microsoft Edge on Windows**.
 
 [Türkçe](README.tr.md) · [User guide](docs/USER-GUIDE.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md)
 
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/hamage-video-downloader/achblabecohkjkaonehondnlhalmcgll)
+
 ![Hamage detecting a public video in the Turkish dark interface](docs/screenshots/popup-dark.png)
 
 ## What it does
@@ -26,16 +28,22 @@ A local video download assistant for **Chrome and Microsoft Edge on Windows**.
 - No separate Python, Node.js or FFmpeg installation is needed for the packaged application.
 - Internet access to the selected media hosts and normal Windows certificate-chain services.
 
-The extension is currently installed **unpacked**. This is not a Chrome Web Store or Edge Add-ons listing. The Windows executables are not advertised as code-signed.
+The Windows executables in the manual ZIP are not advertised as code-signed.
 
 ## Install
 
-1. Open this repository's **Releases** page and choose **v1.0.0**.
-2. Download the Stable ZIP and its matching SHA-256 file. Verify the digest before extracting.
-3. Extract the **entire** archive to a permanent folder. Keep both _internal directories and the bundled tools.
-4. Run **Hamage-Kur.exe** to register the local helper for your Windows account.
-5. In Chrome, open chrome://extensions; in Edge, open edge://extensions. Enable Developer mode, select **Load unpacked**, and choose the extracted **extension** folder.
-6. Open Hamage in each browser. The helper should be connected and FFmpeg available.
+### Chrome Web Store (recommended for Chrome)
+
+1. Install [Hamage Video Downloader](https://chromewebstore.google.com/detail/hamage-video-downloader/achblabecohkjkaonehondnlhalmcgll) from the Chrome Web Store. Developer mode is not needed.
+2. For direct MP4/WebM downloads, choose **Original** format and leave the extension's custom output folder unset. Chrome handles the download without the Windows helper.
+3. Install the separate Windows helper only if you need supported unencrypted, on-demand HLS/DASH downloads, audio/video merging, conversion or a custom output folder in Hamage. Get the complete Stable ZIP from [GitHub Releases](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.0), verify its SHA-256, extract it and run **Hamage-Kur.exe**. Then follow the [store extension registration guide](docs/chrome-web-store/NATIVE-SETUP.md) to connect the helper.
+
+### Manual ZIP (Chrome or Microsoft Edge)
+
+1. Download the Stable ZIP and its matching SHA-256 file from [v1.0.0](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.0). Verify the digest before extracting.
+2. Extract the **entire** archive to a permanent folder. Keep both `_internal` directories and the bundled tools.
+3. In Chrome, open `chrome://extensions`; in Edge, open `edge://extensions`. Enable Developer mode, select **Load unpacked**, and choose the extracted **extension** folder.
+4. If you need the helper features listed above, run **Hamage-Kur.exe** to register it for your Windows account. Reopen Hamage and check that the helper is connected and FFmpeg is available.
 
 Keep the extracted folder: an unpacked extension loads its files from there. Do not disable browser or Windows security protections to install the application.
 
@@ -53,9 +61,9 @@ Screenshots show the actual v1.0 interface in Turkish, without personal download
 
 ## Update and remove
 
-Extract a new release separately, verify it, run its installer, then load/reload its extension folder in both browsers. Confirm the new connection before removing an old extracted folder. There is no automatic updater.
+Chrome updates the Web Store extension independently of the Windows helper. For a manual ZIP update, extract and verify the new release separately, then load its extension folder in each browser where you use it. If you use the helper, run the new installer and verify the connection. If you reinstall the helper for the Web Store extension, repeat the store extension registration. The manual ZIP and helper have no automatic updater.
 
-Remove the extension from each browser and run **Hamage-Kaldir.exe**. The uninstaller removes native registrations; completed downloads, local settings and runtime copies are preserved. See the [full guide](docs/USER-GUIDE.md) before manually removing data.
+Remove the extension from each browser where it is installed. If you installed the helper and no longer need it, run **Hamage-Kaldir.exe**. The uninstaller removes native registrations; completed downloads, local settings and runtime copies are preserved. See the [full guide](docs/USER-GUIDE.md) before manually removing data.
 
 ## Privacy, limitations and release evidence
 

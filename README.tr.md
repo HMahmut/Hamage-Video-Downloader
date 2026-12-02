@@ -4,6 +4,8 @@
 
 [English](README.md) · [Kullanım rehberi](docs/USER-GUIDE.tr.md) · [Gizlilik](PRIVACY.md) · [Güvenlik](SECURITY.md)
 
+[Chrome Web Store’dan yükle](https://chromewebstore.google.com/detail/hamage-video-downloader/achblabecohkjkaonehondnlhalmcgll)
+
 ![Hamage koyu arayüzünde herkese açık video algılama](docs/screenshots/popup-dark.png)
 
 ## Özellikler
@@ -26,18 +28,24 @@
 - Paketli kullanımda ayrıca Python, Node.js veya FFmpeg kurmak gerekmez.
 - Seçilen medya sitelerine ve Windows'un normal sertifika zinciri hizmetlerine internet erişimi.
 
-Eklenti şu anda **paketlenmemiş** olarak yüklenir; Chrome Web Store/Edge Add-ons yayını değildir. EXE dosyalarının kod imzalı olduğu iddia edilmez.
+Manuel ZIP içindeki Windows EXE dosyalarının kod imzalı olduğu iddia edilmez.
 
 ## Kurulum
 
-1. Bu deponun **Releases** bölümünde **v1.0.0** sürümünü açın.
-2. Stable ZIP ve eşleşen SHA-256 dosyasını indirin; özeti doğrulayın.
-3. ZIP'in **tamamını** kalıcı bir klasöre çıkarın. İki _internal klasörünü ve araçları koruyun.
-4. **Hamage-Kur.exe** ile yerel yardımcıyı kullanıcı hesabınıza kaydedin.
-5. Chrome'da chrome://extensions, Edge'de edge://extensions sayfasını açın. Geliştirici modu → **Paketlenmemiş öğe yükle** ile çıkarılan **extension** klasörünü seçin.
-6. İki tarayıcıda da Hamage'yi açıp yerel yardımcının bağlı, FFmpeg'in kullanılabilir olduğunu kontrol edin.
+### Chrome Web Store (Chrome için önerilen)
 
-Paketlenmemiş eklenti dosyalarını bu klasörden okur; klasörü silmeyin. Kurulum için tarayıcı/Windows güvenlik korumalarını kapatmayın.
+1. [Hamage Video Downloader’ı](https://chromewebstore.google.com/detail/hamage-video-downloader/achblabecohkjkaonehondnlhalmcgll) Chrome Web Store’dan yükleyin. Geliştirici modu gerekmez.
+2. Doğrudan MP4/WebM indirmek için **Kaynak biçimi** seçeneğini kullanın ve Hamage’de özel çıktı klasörü seçmeyin. Chrome, indirmeyi Windows yardımcısı olmadan yapar.
+3. Ayrı Windows yardımcısını yalnızca desteklenen şifresiz isteğe bağlı HLS/DASH indirmeleri, ses/görüntü birleştirme, dönüştürme veya Hamage’de özel çıktı klasörü için kurun. [GitHub Releases](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.0) sayfasından Stable ZIP’in tamamını indirin, SHA-256 özetini doğrulayın, paketi çıkarın ve **Hamage-Kur.exe** dosyasını çalıştırın. Sonra yardımcıyı bağlamak için [mağaza eklentisi kayıt rehberini](docs/chrome-web-store/NATIVE-SETUP.md) izleyin.
+
+### Manuel ZIP (Chrome veya Microsoft Edge)
+
+1. [v1.0.0](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.0) sayfasından Stable ZIP’i ve eşleşen SHA-256 dosyasını indirin. Çıkarmadan önce özeti doğrulayın.
+2. ZIP’in **tamamını** kalıcı bir klasöre çıkarın. İki `_internal` klasörünü ve paketle gelen araçları koruyun.
+3. Chrome’da `chrome://extensions`, Edge’de `edge://extensions` sayfasını açın. Geliştirici modunu açıp **Paketlenmemiş öğe yükle** seçeneğiyle çıkarılan **extension** klasörünü seçin.
+4. Yukarıdaki yardımcı özelliklerini kullanacaksanız **Hamage-Kur.exe** ile yardımcıyı Windows kullanıcı hesabınıza kaydedin. Hamage’yi yeniden açıp yardımcının bağlı ve FFmpeg’in kullanılabilir olduğunu kontrol edin.
+
+Paketlenmemiş eklenti dosyalarını bu klasörden okur; klasörü silmeyin. Kurulum için tarayıcı veya Windows güvenlik korumalarını kapatmayın.
 
 ## Kullanım
 
@@ -53,9 +61,9 @@ Görseller gerçek v1.0 arayüzünü gösterir, kişisel indirme geçmişi içer
 
 ## Güncelleme ve kaldırma
 
-Yeni sürümü ayrı klasöre çıkarıp doğrulayın, kurucusunu çalıştırın ve iki tarayıcıdaki eklentiyi yeni klasörden yükleyin/yenileyin. Eski klasörü kaldırmadan yeni bağlantıyı doğrulayın. Otomatik güncelleyici yoktur.
+Chrome, mağaza eklentisini Windows yardımcısından bağımsız günceller. Manuel ZIP’i güncellemek için yeni sürümü doğrulayıp ayrı bir klasöre çıkarın ve kullandığınız tarayıcılarda eklentiyi yeni klasörden yükleyin. Yardımcı kullanıyorsanız yeni kurucuyu çalıştırıp bağlantıyı doğrulayın. Yardımcıyı yeniden kurduğunuzda mağaza eklentisinin kaydını tekrarlayın. Manuel ZIP ve yardımcı otomatik güncellenmez.
 
-İki tarayıcıdan eklentiyi kaldırıp **Hamage-Kaldir.exe** çalıştırın. Native kayıtları kaldırılır; tamamlanan indirmeler, ayarlar ve runtime kopyaları korunur. Verileri elle silmeden [ayrıntılı rehberi](docs/USER-GUIDE.tr.md) okuyun.
+Eklentiyi yüklü olduğu tarayıcılardan kaldırın. Yardımcıyı kurduysanız ve artık kullanmayacaksanız **Hamage-Kaldir.exe** dosyasını çalıştırın. Native kayıtları kaldırılır; tamamlanan indirmeler, ayarlar ve runtime kopyaları korunur. Verileri elle silmeden [ayrıntılı rehberi](docs/USER-GUIDE.tr.md) okuyun.
 
 ## Gizlilik ve bilinen sınırlar
 
