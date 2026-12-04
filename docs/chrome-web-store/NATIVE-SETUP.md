@@ -1,4 +1,23 @@
-# Native Messaging — production ID handoff
+# Native Messaging — Windows helper setup
+
+## Recommended: Windows Helper v1.0.1 (Chrome and Edge)
+
+Direct MP4/WebM downloads in Original format with default output settings do not need the helper.
+
+For advanced features:
+1. Download the complete [Windows Helper v1.0.1 release](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.1) and its matching SHA-256 file.
+2. Verify the ZIP checksum, extract all files to a permanent folder and run **Hamage-Kur.exe** for your Windows account.
+3. Reopen the extension and select **Downloads → Check connection**.
+
+The installer automatically registers the exact Chrome Web Store, Microsoft Edge Add-ons and development IDs in the native host manifest and helper configuration. Manual registration is not needed, including after reinstalling v1.0.1. Do not add wildcard origins or disable Windows/browser security protections. The executables are unsigned; the package includes corresponding source and license notices.
+
+**Türkçe:** Gelişmiş özellikler için yukarıdaki v1.0.1 ZIP paketini ve SHA-256 dosyasını indirin, özeti doğrulayın, paketin tamamını çıkarın ve Hamage-Kur.exe dosyasını çalıştırın. Eklenti kimlikleri otomatik kaydedilir. Eklentiyi yeniden açarak İndirmeler → Bağlantıyı kontrol et seçeneğini kullanın. Kaynak biçimi ve varsayılan çıktı ayarlarıyla doğrudan MP4/WebM indirmeleri yardımcı gerektirmez.
+
+Browser integration was tested using unpacked extension copies in isolated Chrome for Testing and Edge profiles. Store-installed end-to-end verification is a separate check; the Edge submission is under review.
+
+## Legacy v1.0.0 only — manual registration
+
+The following historical instructions apply only to the older Stable helper. Prefer v1.0.1 for store extensions.
 
 The extension always connects to `com.hamage.video_downloader`; it does not hardcode its own ID. The store ZIP omits the development manifest `key`. No guessed ID, placeholder origin or wildcard is installed.
 
@@ -15,4 +34,4 @@ Do not bypass an organization/Windows script policy. If Windows blocks the scrip
 
 Reinstalling Hamage-Kur.exe currently resets allowed origins to the development ID. Run the binder again afterward. Store and development extensions can coexist, but share the helper's settings/jobs: do not use both simultaneously for the same work. Removing the store extension alone does not uninstall the helper or remove videos. Use Hamage-Kaldir.exe to unregister the helper if no longer needed. Backups are intentionally retained for rollback; do not automatically delete user installation data.
 
-**Not yet verified:** actual store-assigned-ID Chrome handshake and store-installed end-to-end download. No store item exists before approved upload. Local fixture/WhatIf tests are not a substitute for this final check.
+This section documents the legacy v1.0.0 helper only. The old binder is not required for v1.0.1.
