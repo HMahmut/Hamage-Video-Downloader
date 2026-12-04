@@ -1,6 +1,6 @@
 import os,sys,json,shutil,hashlib
 from pathlib import Path
-from identity import EXTENSION_ID
+from identity import EXTENSION_ORIGINS
 from artifacts import Workspace,_safe_tree
 NAME='com.hamage.video_downloader'
 def target():return Path(os.environ['LOCALAPPDATA'])/'HamageVideoDownloader-v0.4'
@@ -26,7 +26,7 @@ def install(source,loopback=False,test_directory=None):
    try:bundle.rename(runtime)
    except FileExistsError:pass
  if bundle_digest(binary)!=expected:raise RuntimeError('Installed runtime integrity check failed')
- config={'allowedOrigins':[f'chrome-extension://{EXTENSION_ID}/'],'allowLoopback':bool(loopback)}
+ config={'allowedOrigins':list(EXTENSION_ORIGINS),'allowLoopback':bool(loopback)}
  if test_directory and loopback:config['testDirectory']=str(Path(test_directory).resolve())
  (folder/'config.json').write_text(json.dumps(config),encoding='utf-8')
  manifest=folder/(NAME+'.json');manifest.write_text(json.dumps({'name':NAME,'description':'Hamage Video Downloader media helper','path':str(binary),'type':'stdio','allowed_origins':config['allowedOrigins']}),encoding='utf-8')
