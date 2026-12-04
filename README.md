@@ -36,7 +36,9 @@ The Windows executables in the manual ZIP are not advertised as code-signed.
 
 1. Install [Hamage Video Downloader](https://chromewebstore.google.com/detail/hamage-video-downloader/achblabecohkjkaonehondnlhalmcgll) from the Chrome Web Store. Developer mode is not needed.
 2. For direct MP4/WebM downloads, choose **Original** format and leave the extension's custom output folder unset. Chrome handles the download without the Windows helper.
-3. Install the separate Windows helper only if you need supported unencrypted, on-demand HLS/DASH downloads, audio/video merging, conversion or a custom output folder in Hamage. Get the complete Stable ZIP from [GitHub Releases](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.0), verify its SHA-256, extract it and run **Hamage-Kur.exe**. Then follow the [store extension registration guide](docs/chrome-web-store/NATIVE-SETUP.md) to connect the helper.
+3. Install the separate Windows helper only if you need supported unencrypted, on-demand HLS/DASH downloads, audio/video merging, conversion or a custom output folder in Hamage. Download the separate [Windows Helper v1.0.1](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.1), verify its SHA-256, extract the entire ZIP and run **Hamage-Kur.exe**. The installer automatically registers the Chrome Web Store and Edge Add-ons IDs as well as the development ID. Reopen the extension and check the helper connection. See the [setup guide](docs/chrome-web-store/NATIVE-SETUP.md).
+
+Microsoft Edge Add-ons submission is under review; until a public listing is available, use the manual installation option below for Edge.
 
 ### Manual ZIP (Chrome or Microsoft Edge)
 
@@ -61,7 +63,7 @@ Screenshots show the actual v1.0 interface in Turkish, without personal download
 
 ## Update and remove
 
-Chrome updates the Web Store extension independently of the Windows helper. For a manual ZIP update, extract and verify the new release separately, then load its extension folder in each browser where you use it. If you use the helper, run the new installer and verify the connection. If you reinstall the helper for the Web Store extension, repeat the store extension registration. The manual ZIP and helper have no automatic updater.
+Chrome updates the Web Store extension independently of the Windows helper. For a manual ZIP update, extract and verify the new release separately, then load its extension folder in each browser where you use it. If you use the helper, run the new installer and verify the connection. The v1.0.1 helper installer automatically registers the supported extension IDs on installation and reinstallation. The manual ZIP and helper have no automatic updater.
 
 Remove the extension from each browser where it is installed. If you installed the helper and no longer need it, run **Hamage-Kaldir.exe**. The uninstaller removes native registrations; completed downloads, local settings and runtime copies are preserved. See the [full guide](docs/USER-GUIDE.md) before manually removing data.
 
@@ -69,7 +71,7 @@ Remove the extension from each browser where it is installed. If you installed t
 
 No telemetry backend is implemented. Media addresses may be held locally for active jobs/retries; a bounded history and output-file index remain on this device. Posters, media transfers and OS certificate-chain retrieval can make network requests. The helper does not receive browser cookies or Authorization headers. Browser-managed downloads follow the browser's own session policy.
 
-The Downloads manager header now correctly displays **v1.0 Stable**, consistent with the 1.0.0 manifest and native helper.
+The Downloads manager header now correctly displays **v1.0 Stable**, consistent with the 1.0.0 extension manifest. The separately distributed Windows helper is available as v1.0.1.
 
 Previous validation covered media workflows and clean Windows operation. The final TLS fix passed five sequential public-video downloads and an untrusted-certificate rejection. These results do not guarantee every site or codec. See [validation scope](docs/VALIDATION.md).
 
