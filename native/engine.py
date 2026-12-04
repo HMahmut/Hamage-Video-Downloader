@@ -5,6 +5,7 @@ from host import Host,Failure,find_tool,safe_name,MAX_PLAYLIST,FLAGS,HOME
 from dash import parse_mpd,DashError
 from security import valid_message,publish_no_replace
 from artifacts import Workspace,recover
+from identity import HELPER_VERSION
 
 FORMATS={'mp4','webm','mp3','m4a','wav'}
 def probe(path):
@@ -70,7 +71,7 @@ class Coordinator:
     token=uuid.uuid4().hex;self.plans[token]={**p,'allowed':allowed,'created':time.monotonic()}
     audio=[{k:a.get(k) for k in ('id','codec','bandwidth','sampleRate','language')} for a in p.get('audios',[])]
     result.append({k:p.get(k) for k in ('width','height','duration','codec')}|{'planId':token,'audioOptions':audio,'separateAudio':bool(audio or p.get('audioUrl'))})
-  return {'variants':result,'ffmpeg':True,'version':'1.0.0'}
+  return {'variants':result,'ffmpeg':True,'version':HELPER_VERSION}
  def download(self,m,h):
   with self.lock:plan=self.plans.get(m.get('planId'))
   if not plan or time.monotonic()-plan['created']>1800:raise Failure('analyze_again')
@@ -154,7 +155,7 @@ class Coordinator:
     def tool(name):
      try:find_tool(name);return True
      except Failure:return False
-    value={'version':'1.0.0','ffmpeg':tool('ffmpeg'),'ffprobe':tool('ffprobe'),'directory':str(self.directory())}
+    value={'version':HELPER_VERSION,'ffmpeg':tool('ffmpeg'),'ffprobe':tool('ffprobe'),'directory':str(self.directory())}
    elif op=='chooseFolder':
     with self.dialog_lock:
      import tkinter as tk

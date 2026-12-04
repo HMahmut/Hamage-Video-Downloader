@@ -1,3 +1,4 @@
+HELPER_VERSION = '1.0.1'
 EXTENSION_ID = 'nipgmlnopgegjboebcefleogfhdieeci'
 CHROME_STORE_EXTENSION_ID = 'achblabecohkjkaonehondnlhalmcgll'
 EDGE_STORE_EXTENSION_ID = 'ccnpkmopkhokbphefelldmaekjlpnaij'
