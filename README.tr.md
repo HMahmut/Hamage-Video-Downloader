@@ -36,7 +36,9 @@ Manuel ZIP içindeki Windows EXE dosyalarının kod imzalı olduğu iddia edilme
 
 1. [Hamage Video Downloader’ı](https://chromewebstore.google.com/detail/hamage-video-downloader/achblabecohkjkaonehondnlhalmcgll) Chrome Web Store’dan yükleyin. Geliştirici modu gerekmez.
 2. Doğrudan MP4/WebM indirmek için **Kaynak biçimi** seçeneğini kullanın ve Hamage’de özel çıktı klasörü seçmeyin. Chrome, indirmeyi Windows yardımcısı olmadan yapar.
-3. Ayrı Windows yardımcısını yalnızca desteklenen şifresiz isteğe bağlı HLS/DASH indirmeleri, ses/görüntü birleştirme, dönüştürme veya Hamage’de özel çıktı klasörü için kurun. [GitHub Releases](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.0) sayfasından Stable ZIP’in tamamını indirin, SHA-256 özetini doğrulayın, paketi çıkarın ve **Hamage-Kur.exe** dosyasını çalıştırın. Sonra yardımcıyı bağlamak için [mağaza eklentisi kayıt rehberini](docs/chrome-web-store/NATIVE-SETUP.md) izleyin.
+3. Ayrı Windows yardımcısını yalnızca desteklenen şifresiz isteğe bağlı HLS/DASH indirmeleri, ses/görüntü birleştirme, dönüştürme veya Hamage’de özel çıktı klasörü için kurun. Ayrı [Windows Yardımcısı v1.0.1](https://github.com/HMahmut/Hamage-Video-Downloader/releases/tag/v1.0.1) paketini indirin, SHA-256 özetini doğrulayın, ZIP’in tamamını çıkarın ve **Hamage-Kur.exe** dosyasını çalıştırın. Kurucu Chrome Web Store, Edge Add-ons ve geliştirme kimliklerini otomatik kaydeder. Eklentiyi yeniden açıp yardımcı bağlantısını kontrol edin. [Kurulum rehberi](docs/chrome-web-store/NATIVE-SETUP.md).
+
+Microsoft Edge Add-ons başvurusu incelemededir; herkese açık mağaza kaydı yayımlanana kadar Edge için aşağıdaki manuel kurulum seçeneğini kullanabilirsiniz.
 
 ### Manuel ZIP (Chrome veya Microsoft Edge)
 
@@ -61,7 +63,7 @@ Görseller gerçek v1.0 arayüzünü gösterir, kişisel indirme geçmişi içer
 
 ## Güncelleme ve kaldırma
 
-Chrome, mağaza eklentisini Windows yardımcısından bağımsız günceller. Manuel ZIP’i güncellemek için yeni sürümü doğrulayıp ayrı bir klasöre çıkarın ve kullandığınız tarayıcılarda eklentiyi yeni klasörden yükleyin. Yardımcı kullanıyorsanız yeni kurucuyu çalıştırıp bağlantıyı doğrulayın. Yardımcıyı yeniden kurduğunuzda mağaza eklentisinin kaydını tekrarlayın. Manuel ZIP ve yardımcı otomatik güncellenmez.
+Chrome, mağaza eklentisini Windows yardımcısından bağımsız günceller. Manuel ZIP’i güncellemek için yeni sürümü doğrulayıp ayrı bir klasöre çıkarın ve kullandığınız tarayıcılarda eklentiyi yeni klasörden yükleyin. Yardımcı kullanıyorsanız yeni kurucuyu çalıştırıp bağlantıyı doğrulayın. v1.0.1 yardımcı kurucusu kurulum ve yeniden kurulum sırasında desteklenen eklenti kimliklerini otomatik kaydeder. Manuel ZIP ve yardımcı otomatik güncellenmez.
 
 Eklentiyi yüklü olduğu tarayıcılardan kaldırın. Yardımcıyı kurduysanız ve artık kullanmayacaksanız **Hamage-Kaldir.exe** dosyasını çalıştırın. Native kayıtları kaldırılır; tamamlanan indirmeler, ayarlar ve runtime kopyaları korunur. Verileri elle silmeden [ayrıntılı rehberi](docs/USER-GUIDE.tr.md) okuyun.
 
@@ -69,7 +71,7 @@ Eklentiyi yüklü olduğu tarayıcılardan kaldırın. Yardımcıyı kurduysanı
 
 Telemetri sunucusu yoktur. İş/retry adresleri yerel bellekte/oturumda, sınırlı geçmiş ve dosya dizini bu cihazda tutulabilir. Posterler, medya aktarımı ve işletim sisteminin sertifika zinciri hazırlaması ağ bağlantısı kurabilir. Yerel yardımcıya tarayıcı çerezleri/Authorization başlıkları aktarılmaz. Tarayıcı indirmeleri kendi oturum kurallarına tabidir.
 
-İndirme yöneticisi başlığı artık **v1.0 Stable** gösterir; 1.0.0 manifesti ve yerel yardımcıyla uyumludur.
+İndirme yöneticisi başlığı artık **v1.0 Stable** gösterir; 1.0.0 eklenti manifestiyle uyumludur. Ayrı dağıtılan Windows yardımcısının v1.0.1 sürümü mevcuttur.
 
 Önceki medya ve temiz Windows doğrulamaları korunur. Son TLS düzeltmesiyle beş ardışık internet indirmesi ve güvenilmeyen sertifikanın reddi geçti. Bu, her site/kodek için garanti değildir. [Doğrulama kapsamı](docs/VALIDATION.md).
 
